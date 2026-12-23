@@ -100,7 +100,7 @@ async function tick(){
  }catch(e){status.textContent='Update failed, numbers may be old: '+e.message}
  setTimeout(tick,3000);
 }
-const status=document.getElementById('status');tick();
+const status=document.getElementById('status');tick(,find=document.getElementById('find'));
 </script>"""
 
 
